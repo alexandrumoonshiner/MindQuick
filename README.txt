@@ -1,23 +1,25 @@
-MindQuick v1.0 — Direct Semantic Capture
-Four Selections. Eight Clicks. One Experience. | See. Select. Save.
+MindQuick v1.1 — Guided Capture & Instant Reflection
+Four Selections. Eight Clicks. One Experience. | See. Select. Save. Reflect.
 
-DEPLOYMENT — GitHub Pages
-1. Creează un repository NOU, MindQuick, public, cu branch main.
-2. Dezarhivează pachetul într-un folder nou. Încarcă fișierele din rădăcină
-   în rădăcina repository-ului. Creează folderul catalogs/ în GitHub (de
-   exemplu Add file > Create new file > catalogs/README.md), apoi încarcă
-   cele patru fișiere JSON ÎN acel folder. Nu le lăsa în rădăcină.
-   Alternativ, folosește GitHub Desktop, care păstrează structura folderelor.
-3. Commit: Release MindQuick v1.0 - Direct Semantic Capture
-4. Settings > Pages > Deploy from a branch > main > /(root) > Save.
-5. După deployment, deschide https://<cont>.github.io/MindQuick/.
-   Pentru contul alexandrumoonshiner: https://alexandrumoonshiner.github.io/MindQuick/
-6. Safari iPhone: Share > Add to Home Screen; Chrome/Edge: Install app.
-   În browser, bara browserului și a sistemului pot rămâne vizibile.
+ACTUALIZARE v1.0 → v1.1 — GitHub Pages
+1. Fă un backup JSON din Data înainte de actualizare.
+2. Dezarhivează Update ZIP și încarcă fișierele în rădăcina repository-ului
+   MindQuick existent (Add file > Upload files). Nu șterge repository-ul.
+   Nu modifica folderul catalogs/; baza de date locală rămâne aceeași.
+3. Commit: Release MindQuick v1.1 - Guided Capture and Instant Reflection
+4. După deployment, deschide https://alexandrumoonshiner.github.io/MindQuick/.
+   Reîncarcă pagina; dacă este necesar închide și redeschide PWA instalată.
+   Versiunea este vizibilă în Data. Nu șterge datele site-ului.
+5. Pentru instalare nouă din Full GitHub ZIP, păstrează structura catalogs/
+   cu cele patru fișiere JSON, apoi activează Pages pe main / (root).
 
 UTILIZARE
 - S/P/E/R: o atingere pentru deschidere, una pentru alegerea valorii.
+- Fiecare floare SPE/R afișează întrebarea la persoana întâi.
 - După selecție, apare mesajul de salvare și revine la floarea centrală.
+- După închiderea secvenței, „Scrii reflecția acum?” apare 5 secunde.
+  Atingerea mesajului deschide editorul pentru acea secvență; salvarea
+  sau anularea revine la Capture. O nouă captare înlătură invitația.
 - Poți selecta S/P/E în orice ordine; reselectarea înlocuiește valoarea.
 - R finalizează secvența, inclusiv una incompletă; R la final = 8 clickuri.
 - Înapoi (stânga jos) revine fără captare. Centrul nu este selectabil.
