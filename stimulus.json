@@ -1,0 +1,83 @@
+{
+  "format": "mindquick-primary-v1",
+  "type": "stimulus",
+  "version": "1.0",
+  "source": {
+    "application": "MindFlow v1.1",
+    "catalogVersion": "1.0"
+  },
+  "options": [
+    {
+      "id": "ms-s-01",
+      "label": "Relații",
+      "slot": 0,
+      "color": "#FFCB09",
+      "description": "Interacțiuni și comportamente ale celorlalți.",
+      "active": true,
+      "sourceId": "ms-s-01"
+    },
+    {
+      "id": "ms-s-02",
+      "label": "Sarcini",
+      "slot": 1,
+      "color": "#8BC751",
+      "description": "Condiții de desfășurare a activităților.",
+      "active": true,
+      "sourceId": "ms-s-02"
+    },
+    {
+      "id": "ms-s-03",
+      "label": "Performanță",
+      "slot": 2,
+      "color": "#00A751",
+      "description": "Rezultate, finalizare și omisiuni.",
+      "active": true,
+      "sourceId": "ms-s-03"
+    },
+    {
+      "id": "ms-s-04",
+      "label": "Mediu",
+      "slot": 3,
+      "color": "#009BCD",
+      "description": "Condiții fizice ale locului și deplasării.",
+      "active": true,
+      "sourceId": "ms-s-04"
+    },
+    {
+      "id": "ms-s-05",
+      "label": "Timp",
+      "slot": 4,
+      "color": "#2884C7",
+      "description": "Planuri, tranziții, intervale și repere temporale.",
+      "active": true,
+      "sourceId": "ms-s-05"
+    },
+    {
+      "id": "ms-s-06",
+      "label": "Reguli",
+      "slot": 5,
+      "color": "#8B73B4",
+      "description": "Norme, limite și libertate de decizie.",
+      "active": true,
+      "sourceId": "ms-s-06"
+    },
+    {
+      "id": "ms-s-07",
+      "label": "Corp",
+      "slot": 6,
+      "color": "#F05B62",
+      "description": "Semnale corporale, energie și refacere.",
+      "active": true,
+      "sourceId": "ms-s-07"
+    },
+    {
+      "id": "ms-s-08",
+      "label": "Gânduri",
+      "slot": 7,
+      "color": "#F6923E",
+      "description": "Evenimente mentale, amintiri și claritate cognitivă.",
+      "active": true,
+      "sourceId": "ms-s-08"
+    }
+  ]
+}
