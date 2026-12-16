@@ -1,0 +1,83 @@
+{
+  "format": "mindquick-primary-v1",
+  "type": "perception",
+  "version": "1.0",
+  "source": {
+    "application": "MindFlow v1.1",
+    "catalogVersion": "1.0"
+  },
+  "options": [
+    {
+      "id": "ms-p-01",
+      "label": "Amenințare",
+      "slot": 0,
+      "color": "#FFCB09",
+      "description": "Interpretez situația ca risc pentru integritate sau stabilitate.",
+      "active": true,
+      "sourceId": "ms-p-01"
+    },
+    {
+      "id": "ms-p-02",
+      "label": "Nedreptate",
+      "slot": 1,
+      "color": "#8BC751",
+      "description": "Interpretez situația ca încălcare a echității sau a unei limite.",
+      "active": true,
+      "sourceId": "ms-p-02"
+    },
+    {
+      "id": "ms-p-03",
+      "label": "Obstacol",
+      "slot": 2,
+      "color": "#00A751",
+      "description": "Interpretez situația ca limitare a progresului sau a posibilității de acțiune.",
+      "active": true,
+      "sourceId": "ms-p-03"
+    },
+    {
+      "id": "ms-p-04",
+      "label": "Pierdere",
+      "slot": 3,
+      "color": "#009BCD",
+      "description": "Interpretez situația ca diminuare a unei resurse ori mize.",
+      "active": true,
+      "sourceId": "ms-p-04"
+    },
+    {
+      "id": "ms-p-05",
+      "label": "Respingere",
+      "slot": 4,
+      "color": "#2884C7",
+      "description": "Interpretez situația ca refuz, excludere sau evaluare nefavorabilă.",
+      "active": true,
+      "sourceId": "ms-p-05"
+    },
+    {
+      "id": "ms-p-06",
+      "label": "Noutate",
+      "slot": 5,
+      "color": "#8B73B4",
+      "description": "Interpretez situația ca neobișnuită sau greu de încadrat.",
+      "active": true,
+      "sourceId": "ms-p-06"
+    },
+    {
+      "id": "ms-p-07",
+      "label": "Oportunitate",
+      "slot": 6,
+      "color": "#F05B62",
+      "description": "Identific un avantaj, sprijin sau resursă utilă, inclusiv relațională.",
+      "active": true,
+      "sourceId": "ms-p-07"
+    },
+    {
+      "id": "ms-p-08",
+      "label": "Control",
+      "slot": 7,
+      "color": "#F6923E",
+      "description": "Interpretez situația ca inteligibilă, gestionabilă, stabilă sau sigură.",
+      "active": true,
+      "sourceId": "ms-p-08"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "format": "mindquick-primary-v1",
+  "type": "emotion",
+  "version": "1.0",
+  "source": {
+    "application": "MindFlow v1.1",
+    "catalogVersion": "1.0"
+  },
+  "options": [
+    {
+      "id": "ms-e-01",
+      "label": "Bucurie",
+      "slot": 0,
+      "color": "#FFDD79",
+      "description": "Trăiesc o stare de bucurie.",
+      "active": true,
+      "sourceId": "ms-e-01-02"
+    },
+    {
+      "id": "ms-e-02",
+      "label": "Încredere",
+      "slot": 1,
+      "color": "#ACD36B",
+      "description": "Resimt încredere și deschidere.",
+      "active": true,
+      "sourceId": "ms-e-02-02"
+    },
+    {
+      "id": "ms-e-03",
+      "label": "Frică",
+      "slot": 2,
+      "color": "#2FB775",
+      "description": "Resimt teamă în fața unei amenințări.",
+      "active": true,
+      "sourceId": "ms-e-03-02"
+    },
+    {
+      "id": "ms-e-04",
+      "label": "Surpriză",
+      "slot": 3,
+      "color": "#2CB0DA",
+      "description": "Sunt surprins de ceva neașteptat.",
+      "active": true,
+      "sourceId": "ms-e-04-02"
+    },
+    {
+      "id": "ms-e-05",
+      "label": "Tristețe",
+      "slot": 4,
+      "color": "#75A8DB",
+      "description": "Resimt tristețe.",
+      "active": true,
+      "sourceId": "ms-e-05-02"
+    },
+    {
+      "id": "ms-e-06",
+      "label": "Dezgust",
+      "slot": 5,
+      "color": "#A692C7",
+      "description": "Resimt dezgust sau respingere afectivă.",
+      "active": true,
+      "sourceId": "ms-e-06-02"
+    },
+    {
+      "id": "ms-e-07",
+      "label": "Furie",
+      "slot": 6,
+      "color": "#F1726D",
+      "description": "Resimt furie.",
+      "active": true,
+      "sourceId": "ms-e-07-02"
+    },
+    {
+      "id": "ms-e-08",
+      "label": "Anticipare",
+      "slot": 7,
+      "color": "#FCAF67",
+      "description": "Sunt orientat afectiv spre ceea ce urmează.",
+      "active": true,
+      "sourceId": "ms-e-08-02"
+    }
+  ]
+}

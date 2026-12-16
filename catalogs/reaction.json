@@ -1,0 +1,87 @@
+{
+  "format": "mindquick-primary-v1",
+  "type": "reaction",
+  "version": "1.0",
+  "options": [
+    {
+      "id": "mq-r-np",
+      "label": "Neutru-pozitivă",
+      "slot": 0,
+      "color": "#DCE775",
+      "score": 0.25,
+      "description": "Îmi evaluez reacția ca fiind neutru-pozitivă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-p",
+      "label": "Pozitivă",
+      "slot": 1,
+      "color": "#66BB6A",
+      "score": 0.75,
+      "description": "Îmi evaluez reacția ca fiind pozitivă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-vp",
+      "label": "Foarte pozitivă",
+      "slot": 2,
+      "color": "#2E7D32",
+      "score": 1,
+      "description": "Îmi evaluez reacția ca fiind foarte pozitivă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-mp",
+      "label": "Ușor pozitivă",
+      "slot": 3,
+      "color": "#AED581",
+      "score": 0.5,
+      "description": "Îmi evaluez reacția ca fiind ușor pozitivă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-nn",
+      "label": "Neutru-negativă",
+      "slot": 4,
+      "color": "#FFD180",
+      "score": -0.25,
+      "description": "Îmi evaluez reacția ca fiind neutru-negativă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-n",
+      "label": "Negativă",
+      "slot": 5,
+      "color": "#E57373",
+      "score": -0.75,
+      "description": "Îmi evaluez reacția ca fiind negativă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-vn",
+      "label": "Foarte negativă",
+      "slot": 6,
+      "color": "#D32F2F",
+      "score": -1,
+      "description": "Îmi evaluez reacția ca fiind foarte negativă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    },
+    {
+      "id": "mq-r-mn",
+      "label": "Ușor negativă",
+      "slot": 7,
+      "color": "#EF9A9A",
+      "score": -0.5,
+      "description": "Îmi evaluez reacția ca fiind ușor negativă.",
+      "active": true,
+      "scale": "mindquick-r8-v1"
+    }
+  ]
+}
